@@ -1,4 +1,4 @@
-# Abrorxon Abdumaxmudov — Portfolio
+# Abdumaxmudov Abrorxon — Portfolio
 
 Shaxsiy portfolio sayti: https://abdumahmudov.github.io/
 

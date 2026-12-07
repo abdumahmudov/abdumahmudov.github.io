@@ -85,8 +85,8 @@ function applyLang(lang) {
   });
   root.setAttribute("lang", lang);
   document.title = lang === "en"
-    ? "Abrorxon Abdumaxmudov — Fullstack developer | Portfolio"
-    : "Abrorxon Abdumaxmudov — Fullstack dasturchi | Portfolio";
+    ? "Abdumaxmudov Abrorxon — Fullstack developer | Portfolio"
+    : "Abdumaxmudov Abrorxon — Fullstack dasturchi | Portfolio";
   save("lang", lang);
 }
 
