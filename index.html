@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Google qidiruvida ko'rinadigan sarlavha va tavsif -->
+  <title>Abrorxon Abdumaxmudov — Fullstack dasturchi | Portfolio</title>
+  <meta name="description" content="Abrorxon Abdumaxmudov — Namanganlik yosh fullstack dasturchi. Saytlar yaratadi: HTML, CSS, Git, GitHub, Figma. Rus tili, ingliz tili (IELTS 6.5). Portfolio va aloqa.">
+  <meta name="keywords" content="Abrorxon Abdumaxmudov, Abrorxon Abdumahmudov, Abdumaxmudov, Abdumahmudov, dasturchi, fullstack, sayt yaratish, web dasturlash, Namangan, portfolio">
+  <meta name="author" content="Abrorxon Abdumaxmudov">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://abdumahmudov.github.io/">
+
+  <!-- Ijtimoiy tarmoqlarda link ulashilganda chiqadigan ko'rinish -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Abrorxon Abdumaxmudov — Fullstack dasturchi">
+  <meta property="og:description" content="Namanganlik yosh dasturchi: saytlar yaratish, dizayn, rus va ingliz tillari (IELTS 6.5).">
+  <meta property="og:url" content="https://abdumahmudov.github.io/">
+  <meta property="og:locale" content="uz_UZ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Google uchun tuzilgan ma'lumot: bu sayt kim haqida -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abrorxon Abdumaxmudov",
+    "alternateName": ["Abrorxon Abdumahmudov", "Abdumaxmudov Abrorxon", "Abdumahmudov Abrorxon"],
+    "jobTitle": "Fullstack dasturchi",
+    "url": "https://abdumahmudov.github.io/",
+    "address": { "@type": "PostalAddress", "addressRegion": "Namangan", "addressCountry": "UZ" },
+    "knowsAbout": ["HTML", "CSS", "Git", "GitHub", "Figma", "Web development"],
+    "knowsLanguage": ["uz", "ru", "en"],
+    "sameAs": [
+      "https://github.com/abdumahmudov",
+      "https://t.me/Abdumahmudov_70",
+      "https://www.instagram.com/Abdumahmudov_70"
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#131a2b">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Sahifa ochilishidan oldin mavzu va tilni tiklash (miltillamasligi uchun) -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      d.classList.add("js");
+      try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      d.setAttribute("data-theme", t);
+      if (l === "en") d.setAttribute("lang", "en");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Asosiy qismga o'tish</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="mark" href="#" aria-label="Bosh sahifa">AA</a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#about" data-i18n="nav_about">Men haqimda</a>
+      <a href="#directions" data-i18n="nav_dir">Yo'nalishlar</a>
+      <a href="#skills" data-i18n="nav_skills">Ko'nikmalar</a>
+      <a href="#contact" data-i18n="nav_contact">Aloqa</a>
+    </nav>
+    <div class="toggles">
+      <button class="toggle" id="langBtn" type="button" aria-label="Tilni almashtirish / Switch language">
+        <span data-lang="uz">UZ</span><span data-lang="en">EN</span>
+      </button>
+      <button class="toggle" id="themeBtn" type="button" aria-label="Yorug' yoki qorong'i rejim">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="toggle menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menyu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== BOSH QISM ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-hello intro" style="--d:0" data-i18n="hello">Salom, men</p>
+        <h1 class="hero-name">
+          <span class="mask"><span class="line intro" style="--d:1">Abrorxon</span></span>
+          <span class="mask"><span class="line intro" style="--d:2">Abdumaxmudov</span></span>
+        </h1>
+        <p class="hero-role intro" style="--d:3">
+          <span data-i18n="role">Fullstack dasturchi</span>
+          <span class="hero-place" data-i18n="place">Namangan, O'zbekiston</span>
+        </p>
+        <p class="hero-lead intro" style="--d:4" data-i18n="lead">Men saytlar yarataman: avval ko'rinishini chizaman, keyin kodini yozaman va internetga joylayman. Maqsadim kompyuter sohasining barcha yo'nalishlarini mukammal egallash.</p>
+        <div class="hero-cta intro" style="--d:5">
+          <a class="btn btn-main" href="https://t.me/Abdumahmudov_70" target="_blank" rel="noopener" data-i18n="cta_tg">Telegramda yozish</a>
+          <a class="btn btn-ghost" href="#directions" data-i18n="cta_dir">Nima bilan shug'ullanaman</a>
+        </div>
+      </div>
+
+      <!-- Sayt qanday yaratilishini ko'rsatuvchi jonli rasm -->
+      <figure class="build intro" style="--d:3" aria-hidden="true">
+        <div class="win">
+          <div class="win-bar"><i></i><i></i><i></i><span class="win-url">abdumahmudov.github.io</span></div>
+          <div class="win-body">
+            <div class="code">
+              <b style="--w:62%;--n:0"></b>
+              <b style="--w:44%;--n:1" class="ind"></b>
+              <b style="--w:70%;--n:2" class="ind acc"></b>
+              <b style="--w:52%;--n:3" class="ind"></b>
+              <b style="--w:36%;--n:4"></b>
+              <b style="--w:58%;--n:5" class="acc2"></b>
+              <b style="--w:40%;--n:6" class="ind"></b>
+            </div>
+            <div class="page">
+              <div class="pg-nav" style="--n:0"></div>
+              <div class="pg-title" style="--n:1"></div>
+              <div class="pg-text" style="--n:2"></div>
+              <div class="pg-text short" style="--n:3"></div>
+              <div class="pg-btn" style="--n:4"></div>
+              <div class="pg-cards" style="--n:5"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="build-cap">
+          <span class="step s1" data-i18n="b1">Chizaman</span>
+          <span class="step s2" data-i18n="b2">Kod yozaman</span>
+          <span class="step s3" data-i18n="b3">Joylayman</span>
+        </figcaption>
+      </figure>
+
+      <a class="scroll-hint intro" style="--d:6" href="#about" aria-label="Pastga">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== MEN HAQIMDA ===== -->
+    <section class="section about" id="about">
+      <h2 class="h2 reveal" data-i18n="about_title">Men haqimda</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="reveal" data-i18n="about_p1">Men 17 yoshdaman, Namangan viloyatidanman va rus maktabida 11-sinfda o'qiyman. Bo'sh vaqtimni saytlar yaratishga bag'ishlayman: sahifaning ko'rinishini Figma dasturida chizaman, keyin uni kod bilan yozaman.</p>
+          <p class="reveal" style="--d:1" data-i18n="about_p2">Rus tilini erkin bilaman, ingliz tilini esa jiddiy o'rganyapman: IELTS imtihonidan 6.5 ball olganman va natijani oshirish ustida ishlayapman. Dasturlash bo'yicha eng yaxshi darslik va hujjatlar ingliz tilida, shuning uchun bu men uchun juda muhim.</p>
+        </div>
+        <dl class="facts">
+          <div class="reveal" style="--d:0"><dt data-i18n="f_age">Yoshim</dt><dd><span class="count" data-to="17">17</span></dd></div>
+          <div class="reveal" style="--d:1"><dt data-i18n="f_school">O'qishim</dt><dd><span class="count" data-to="11">11</span><span data-i18n="f_school_v">-sinf</span></dd></div>
+          <div class="reveal" style="--d:2"><dt data-i18n="f_ielts">IELTS natijam</dt><dd><span class="count" data-to="6.5" data-dec="1">6.5</span></dd></div>
+          <div class="reveal" style="--d:3"><dt data-i18n="f_city">Viloyatim</dt><dd>Namangan</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== YO'NALISHLAR ===== -->
+    <section class="section directions" id="directions">
+      <div class="sec-head">
+        <h2 class="h2 reveal" data-i18n="dir_title">Yo'nalishlar</h2>
+        <p class="sec-sub reveal" style="--d:1" data-i18n="dir_sub">Qaysi sohalar bilan shug'ullanaman va har birida qay darajadaman.</p>
+      </div>
+
+      <div class="dir-grid">
+        <!-- 1 -->
+        <article class="dir reveal" style="--d:0; --c: var(--dev)">
+          <div class="dir-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M11 9 4 16l7 7M21 9l7 7-7 7M18 6l-4 20"/></svg>
+          </div>
+          <h3 data-i18n="d1_t">Veb-dasturlash</h3>
+          <p class="dir-what" data-i18n="d1_w">Internetda ochiladigan saytlarni kod yozib yaratish.</p>
+          <ul class="dir-can">
+            <li data-i18n="d1_a">Saytni noldan yozaman</li>
+            <li data-i18n="d1_b">Telefon va kompyuterda chiroyli ko'rinadigan qilaman</li>
+            <li data-i18n="d1_c">Saytni internetga joylayman</li>
+          </ul>
+          <div class="level">
+            <div class="meter" data-l="2"><i></i><i></i><i></i><i></i></div>
+            <span class="level-name" data-i18n="lv2">O'rganyapman va amalda qo'llayman</span>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="dir reveal" style="--d:1; --c: var(--rose)">
+          <div class="dir-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M6 26 20 12l4 4L10 30H6z"/><path d="m22 10 3-3 4 4-3 3"/><circle cx="9" cy="9" r="4"/></svg>
+          </div>
+          <h3 data-i18n="d2_t">Dizayn</h3>
+          <p class="dir-what" data-i18n="d2_w">Sayt qanday ko'rinishini kod yozishdan oldin chizib, rejalash.</p>
+          <ul class="dir-can">
+            <li data-i18n="d2_a">Sahifa maketini Figma'da chizaman</li>
+            <li data-i18n="d2_b">Mos rang va shriftlarni tanlayman</li>
+          </ul>
+          <div class="level">
+            <div class="meter" data-l="2"><i></i><i></i><i></i><i></i></div>
+            <span class="level-name" data-i18n="lv2">O'rganyapman va amalda qo'llayman</span>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="dir reveal" style="--d:2; --c: var(--eng)">
+          <div class="dir-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4c4 4 4 20 0 24M16 4c-4 4-4 20 0 24"/></svg>
+          </div>
+          <h3 data-i18n="d3_t">Tillar</h3>
+          <p class="dir-what" data-i18n="d3_w">O'zbek tilidan tashqari ikki tilni bilaman. Ular menga dunyo bo'ylab darsliklar, hujjatlar va odamlar bilan ishlash imkonini beradi.</p>
+          <div class="langs">
+            <div class="lang-row">
+              <div class="lang-top">
+                <span class="lang-name" data-i18n="lang_en">Ingliz tili</span>
+                <span class="level-name" data-i18n="lv_en">IELTS 6.5: yaxshi daraja</span>
+              </div>
+              <div class="meter" data-l="3"><i></i><i></i><i></i><i></i></div>
+              <p class="lang-note" data-i18n="note_en">Texnik maqola va kurslarni asl tilida o'qiyman, natijani oshirish ustida ishlayapman.</p>
+            </div>
+            <div class="lang-row">
+              <div class="lang-top">
+                <span class="lang-name" data-i18n="lang_ru">Rus tili</span>
+                <span class="level-name" data-i18n="lv_ru">Erkin daraja</span>
+              </div>
+              <div class="meter" data-l="3"><i></i><i></i><i></i><i></i></div>
+              <p class="lang-note" data-i18n="note_ru">Rus maktabida o'qiyman, barcha darslarim rus tilida. Sertifikatni hali olmaganman.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4: kelajak -->
+        <article class="dir dir-next reveal" style="--d:3; --c: var(--muted)">
+          <div class="dir-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M16 4v6M16 22v6M4 16h6M22 16h6"/><circle cx="16" cy="16" r="4"/></svg>
+          </div>
+          <h3 data-i18n="d4_t">Keyingi maqsad: fullstack</h3>
+          <p class="dir-what" data-i18n="d4_w">Saytning ko'rinadigan qismini ham, orqa tomonini ham (server va ma'lumotlar saqlanadigan joy) yarata olish.</p>
+          <ul class="dir-can">
+            <li><b>JavaScript</b> <span data-i18n="d4_a">— saytni jonli va interaktiv qilish</span></li>
+            <li><b>Backend</b> <span data-i18n="d4_b">— saytning "ko'rinmas" server qismi</span></li>
+            <li><b data-i18n="d4_db">Ma'lumotlar bazasi</b> <span data-i18n="d4_c">— foydalanuvchi ma'lumotlarini saqlash</span></li>
+          </ul>
+          <div class="level">
+            <span class="level-name" data-i18n="lv0">Rejada: navbatdagi qadamlarim</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="level-key reveal">
+        <span data-i18n="key">Daraja shkalasi:</span>
+        <span class="k"><i class="on"></i><i></i><i></i><i></i> <span data-i18n="k1">boshlang'ich</span></span>
+        <span class="k"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i> <span data-i18n="k4">mutaxassis</span></span>
+      </p>
+    </section>
+
+    <!-- ===== KO'NIKMALAR ===== -->
+    <section class="section skills" id="skills">
+      <div class="sec-head">
+        <h2 class="h2 reveal" data-i18n="skills_title">Ko'nikmalar</h2>
+        <p class="sec-sub reveal" style="--d:1" data-i18n="skills_sub">Qaysi vositalar bilan ishlayman va ular nima uchun kerak, oddiy tilda.</p>
+      </div>
+      <ul class="tools">
+        <li class="tool reveal" style="--d:0">
+          <span class="tool-name">HTML</span>
+          <span class="tool-what" data-i18n="t_html">Saytning skeleti: sarlavha, matn va rasmlar qayerda turishini belgilaydi.</span>
+        </li>
+        <li class="tool reveal" style="--d:1">
+          <span class="tool-name">CSS</span>
+          <span class="tool-what" data-i18n="t_css">Saytning "kiyimi": ranglar, shriftlar, joylashuv va animatsiyalar.</span>
+        </li>
+        <li class="tool reveal" style="--d:2">
+          <span class="tool-name">Git</span>
+          <span class="tool-what" data-i18n="t_git">Kodning har bir o'zgarishini saqlaydi. Xato bo'lsa, oldingi holatga qaytish mumkin.</span>
+        </li>
+        <li class="tool reveal" style="--d:3">
+          <span class="tool-name">GitHub</span>
+          <span class="tool-what" data-i18n="t_gh">Kodni internetda saqlash va saytni bepul joylash xizmati. Bu sayt ham o'sha yerda.</span>
+        </li>
+        <li class="tool reveal" style="--d:4">
+          <span class="tool-name">Figma</span>
+          <span class="tool-what" data-i18n="t_figma">Sayt dizaynini chizish dasturi: kod yozishdan oldingi "chizma".</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== ALOQA ===== -->
+    <section class="section contact" id="contact">
+      <h2 class="h2 reveal" data-i18n="contact_title">Aloqa</h2>
+      <p class="contact-lead reveal" style="--d:1" data-i18n="contact_lead">Sayt kerakmi, savolingiz bormi yoki shunchaki tanishmoqchimisiz? Yozing. Eng tez Telegram orqali javob beraman.</p>
+      <ul class="links">
+        <li class="reveal" style="--d:0">
+          <a href="https://t.me/Abdumahmudov_70" target="_blank" rel="noopener">
+            <span class="l-name">Telegram</span>
+            <span class="l-handle">@Abdumahmudov_70</span>
+            <svg class="l-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </li>
+        <li class="reveal" style="--d:1">
+          <a href="https://www.instagram.com/Abdumahmudov_70" target="_blank" rel="noopener">
+            <span class="l-name">Instagram</span>
+            <span class="l-handle">@Abdumahmudov_70</span>
+            <svg class="l-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </li>
+        <li class="reveal" style="--d:2">
+          <a href="https://github.com/abdumahmudov" target="_blank" rel="noopener">
+            <span class="l-name">GitHub</span>
+            <span class="l-handle">abdumahmudov</span>
+            <svg class="l-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span id="year">2026</span> Abrorxon Abdumaxmudov</p>
+    <p data-i18n="foot_built">HTML va CSS bilan qo'lda yozilgan, GitHub Pages'da joylashgan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
